@@ -54,7 +54,12 @@ Abertura empática, verificação de identidade, senha temporária e orientaçã
 | NET17978110975242 — Owen Callahan (Alto, +3) | Internet totalmente fora | Queda geral; voltou sem intervenção e foi confirmada com o usuário |
 | INC0012870 — Dorothy Martinez (Alto, +20) | Nenhuma impressora do escritório funcionava | Servidor de impressão PRINT01 degradado, reiniciado e validado com teste de impressão |
 
-Prints de ticket e chat de cada chamado serão adicionados à pasta `prints/` (upload pendente). Destaques técnicos da sessão: VPN com cache limpo via cmd e servidor de impressão reiniciado com validação.
+Prints de ticket e chat de cada chamado na pasta `prints/` (o do Dominik Varga fica fora dos prints porque o chat mostra a senha da máquina dele).
+
+![INC0012870 — chamado e chat](prints/inc0012870-dorothy-martinez-chamado-chat.png)
+![INC0012865 — chamado e chat](prints/inc0012865-kevin-park-chamado-chat.png)
+
+ Destaques técnicos da sessão: VPN com cache limpo via cmd e servidor de impressão reiniciado com validação.
 
 ## O que pratico aqui
 
