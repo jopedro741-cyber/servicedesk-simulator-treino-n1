@@ -4,7 +4,7 @@ Registro prático de treino em atendimento de suporte N1 na plataforma [ServiceD
 
 Este projeto complementa meu [laboratório de GLPI](https://github.com/jopedro741-cyber/glpi-service-desk-lab): lá eu montei o ambiente (departamentos, grupos N1/N2, categorias, SLA e base de conhecimento); aqui eu mostro o atendimento em si — triagem, comunicação com o usuário, troubleshooting e fechamento documentado.
 
-**Status:** em andamento · **Início:** 20/12/2026 · **Autor:** João Pedro Ferreira da Silva — estudante de Análise e Desenvolvimento de Sistemas (UniUnica), buscando vaga de suporte N1 / service desk.
+**Status:** em andamento · **Início:** 20/12/2026 · **Total:** 10 chamados resolvidos em 2 sessões · 212 pontos · nível Bronze (88 pontos para Prata) · **Autor:** João Pedro Ferreira da Silva — estudante de Análise e Desenvolvimento de Sistemas (UniUnica), buscando vaga de suporte N1 / service desk.
 
 ## Sessão 1 — 20/12/2026
 
@@ -42,6 +42,20 @@ Abertura empática, verificação de identidade, senha temporária e orientaçã
 
 > Aprendizado registrado da sessão: nunca pedir credenciais ao usuário — a verificação de identidade se faz sem solicitar a senha dele.
 
+## Sessão 2 — 21/12/2026
+
+**Resultado: 5 chamados resolvidos** (1 crítico, 4 altos) · +61 pontos · total 212 pontos, nível Bronze, sequência de 2 dias.
+
+| Chamado | Problema | Como foi resolvido |
+|---|---|---|
+| NET17978110764500 — Zara Ahmed (Crítico, +3) | Wi-Fi caindo | Queda geral do provedor; conexão voltou sozinha e foi confirmada com a usuária |
+| NET17978110732591 — Dominik Varga (Alto, +15) | VPN desconectada, sem acesso a nada | Acesso remoto, limpeza do cache da VPN via cmd, reinício e teste com o usuário |
+| INC0012865 — Kevin Park (Alto, +20) | Relógio errado após mudança de horário | Fuso corrigido de Eastern para Central e localização automática desativada, com confirmação |
+| NET17978110975242 — Owen Callahan (Alto, +3) | Internet totalmente fora | Queda geral; voltou sem intervenção e foi confirmada com o usuário |
+| INC0012870 — Dorothy Martinez (Alto, +20) | Nenhuma impressora do escritório funcionava | Servidor de impressão PRINT01 degradado, reiniciado e validado com teste de impressão |
+
+Prints de ticket e chat de cada chamado serão adicionados à pasta `prints/` (upload pendente). Destaques técnicos da sessão: VPN com cache limpo via cmd e servidor de impressão reiniciado com validação.
+
 ## O que pratico aqui
 
 - Triagem e classificação: incidente x requisição x problema
@@ -52,5 +66,5 @@ Abertura empática, verificação de identidade, senha temporária e orientaçã
 
 ## Próximos passos
 
-- [ ] Sessão 2: print do ticket + print do chat em cada chamado, antes de fechar
+- [x] Sessão 2: print do ticket + print do chat em cada chamado, antes de fechar
 - [ ] Meta: 15–20 chamados registrados para fechar a primeira versão do portfólio
