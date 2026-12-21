@@ -1,2 +1,56 @@
-# servicedesk-simulator-treino-n1
-Treino prático de atendimento N1 no ServiceDesk Simulator: triagem, troubleshooting, comunicação com o usuário e documentação — chamados reais de simulação com prints de ticket e chat.
+# Service Desk Simulator — Treino Prático de Atendimento N1
+
+Registro prático de treino em atendimento de suporte N1 na plataforma [ServiceDesk Simulator](https://servicedesk-simulator.com), que simula a rotina real de um service desk: fila de chamados, chat com o usuário, ferramentas de diretório, monitoramento e acesso remoto, e documentação de cada atendimento.
+
+Este projeto complementa meu [laboratório de GLPI](https://github.com/jopedro741-cyber/glpi-service-desk-lab): lá eu montei o ambiente (departamentos, grupos N1/N2, categorias, SLA e base de conhecimento); aqui eu mostro o atendimento em si — triagem, comunicação com o usuário, troubleshooting e fechamento documentado.
+
+**Status:** em andamento · **Início:** 20/12/2026 · **Autor:** João Pedro Ferreira da Silva — estudante de Análise e Desenvolvimento de Sistemas (UniUnica), buscando vaga de suporte N1 / service desk.
+
+## Sessão 1 — 20/12/2026
+
+Primeira sessão após o módulo "kit de boas-vindas" (diferença entre incidente, requisição e problema; mapa das ferramentas do simulador e o que cada uma representa num service desk real: Diretório/ADUC, monitoramento, acesso remoto e implantação de computador).
+
+**Resultado: 5 chamados resolvidos** (2 críticos, 2 altos, 1 médio) · 151 pontos · nível Bronze.
+
+### Destaques
+
+#### 1. INC0012858 — Andar inteiro sem internet (Crítico, +30)
+Usuário relatou falta de internet; a triagem de escopo ("é só com você ou o andar inteiro?") mostrou que era o 3º andar todo. Causa: switch fora do ar, reiniciado e confirmado com o usuário antes do fechamento.
+*O que mostra:* abertura identificada, confirmação de escopo, aviso durante a espera e validação com o usuário antes de fechar.
+
+![INC0012858 — chamado e chat](prints/inc0012858-mike-chamado-chat.png)
+
+#### 2. INC0012871 — PC que não liga (Crítico, +34)
+Troubleshooting passo a passo pelo chat: tomada, fonte de alimentação, notebook/desktop, até concluir pela substituição do equipamento — com endereço de entrega, confirmação do substituto e devolução do antigo.
+*O que mostra:* diagnóstico por eliminação e condução completa do processo de troca.
+
+![INC0012871 — chamado e chat](prints/inc0012871-quinn-chamado-chat.png)
+
+#### 3. INC0012855 — Senha expirada pós-férias (Alto, +20)
+Abertura empática, verificação de identidade, senha temporária e orientação para troca, com confirmação de acesso.
+*O que mostra:* fluxo correto de reset de senha com verificação de identidade. (Código de verificação borrado no print.)
+
+![INC0012855 — chamado](prints/inc0012855-maria-chamado-1.png)
+![INC0012855 — chat com código borrado](prints/inc0012855-maria-chat-borrado.png)
+
+### Demais chamados da sessão
+
+| Chamado | Tipo | O que foi praticado |
+|---|---|---|
+| VPN desconectada derrubando unidade de rede (Sarah) | Rede / acesso remoto | Diagnóstico clássico de home office: VPN x unidade mapeada |
+| Transferência de departamento (Tom) | Processo / acesso | Concessão do acesso novo **e remoção do acesso antigo** — revogação é parte da segurança |
+
+> Aprendizado registrado da sessão: nunca pedir credenciais ao usuário — a verificação de identidade se faz sem solicitar a senha dele.
+
+## O que pratico aqui
+
+- Triagem e classificação: incidente x requisição x problema
+- Confirmação de escopo e impacto antes de agir
+- Comunicação com o usuário: abertura identificada, linguagem simples, confirmação antes de fechar
+- Troubleshooting de acesso, rede (VPN, switch), hardware e processo
+- Documentação da resolução: o que foi feito e como foi verificado
+
+## Próximos passos
+
+- [ ] Sessão 2: print do ticket + print do chat em cada chamado, antes de fechar
+- [ ] Meta: 15–20 chamados registrados para fechar a primeira versão do portfólio
