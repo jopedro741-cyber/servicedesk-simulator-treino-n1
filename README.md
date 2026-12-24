@@ -4,7 +4,7 @@ Registro prático de treino em atendimento de suporte N1 na plataforma [ServiceD
 
 Este projeto complementa meu [laboratório de GLPI](https://github.com/jopedro741-cyber/glpi-service-desk-lab): lá eu montei o ambiente (departamentos, grupos N1/N2, categorias, SLA e base de conhecimento); aqui eu mostro o atendimento em si — triagem, comunicação com o usuário, troubleshooting e fechamento documentado.
 
-**Status:** em andamento · **Início:** 20/12/2026 · **Total:** 10 chamados resolvidos em 2 sessões · 212 pontos · nível Bronze (88 pontos para Prata) · **Autor:** João Pedro Ferreira da Silva — estudante de Análise e Desenvolvimento de Sistemas (UniUnica), buscando vaga de suporte N1 / service desk.
+**Status:** em andamento · **Início:** 20/12/2026 · **Total:** 18 chamados na lista · 314 pontos · nível Prata (436 para Ouro) · ranking global #13.671 · 17/20 para o certificado First Line Support (faltam 3) · precisão 92% · tempo médio 12 min · **Autor:** João Pedro Ferreira da Silva — estudante de Análise e Desenvolvimento de Sistemas (UniUnica), buscando vaga de suporte N1 / service desk.
 
 ## Sessão 1 — 20/12/2026
 
@@ -61,6 +61,32 @@ Prints de ticket e chat de cada chamado na pasta `prints/` (o do Dominik Varga f
 
  Destaques técnicos da sessão: VPN com cache limpo via cmd e servidor de impressão reiniciado com validação.
 
+## Sessão 3 — 23 e 24/12/2026
+
+**Resultado:** 5 chamados novos · total 314 pontos, nível Prata (436 para Ouro) · ranking global #13.671 · 17/20 para o certificado First Line Support (faltam 3) · precisão 92% · tempo médio 12 min
+
+| Data | Chamado | Pontos | Como foi conduzido |
+|---|---|---|---|
+| 23/12/2026 | WiFi desconectando | +10 | Conexão já estável ao contatar; confirmação registrada |
+| 23/12/2026 | VPN | +15 | Limpeza de cache pelo cmd (`ipconfig /flushdns`), reinício e confirmação |
+| Sessão 3 | Acesso de gerente — INC422665 | +18 | Acesso elevado não concedido sem validação; chamado escalado para a equipe de segurança (ver destaque abaixo) |
+| 24/12/2026 | WiFi | +10 | Conexão voltou sozinha; orientação registrada |
+| 24/12/2026 | VPN | +15 | Limpeza de cache, reinício e confirmação |
+
+### Destaque — INC422665: acesso de gerente e escalação para segurança
+
+A usuária pediu acesso de gerente alegando uma promoção confirmada pelo RH. Antes de liberar qualquer acesso elevado, avisei que verificaria com o RH e com o gerente direto dela. O gerente direto não sabia da promoção e o RH não confirmou. Sem confirmação por canal autorizado, o acesso não foi concedido e o chamado foi escalado para a equipe de segurança.
+
+**Aprendizado:** privilégio mínimo sempre; urgência não substitui validação. A solução esperada pelo simulador era conceder o acesso — a conduta real, diante de uma promoção não confirmada, foi escalar.
+
+Os prints desta sessão ainda não foram publicados: os capturados trazem nome, e-mail e ramal do solicitante fictício e serão incluídos depois do borrão desses dados.
+
+### Aprendizados da rodada
+
+- Chamado que já chega funcionando exige confirmação com o usuário, registro da causa provável e orientação sobre o que fazer se voltar.
+- Acesso elevado exige confirmação por canal autorizado — nunca só pela palavra de quem pede.
+- A repetição do roteiro de VPN (limpeza de cache, reinício e confirmação) virou procedimento dominado.
+
 ## O que pratico aqui
 
 - Triagem e classificação: incidente x requisição x problema
@@ -72,4 +98,6 @@ Prints de ticket e chat de cada chamado na pasta `prints/` (o do Dominik Varga f
 ## Próximos passos
 
 - [x] Sessão 2: print do ticket + print do chat em cada chamado, antes de fechar
-- [ ] Meta: 15–20 chamados registrados para fechar a primeira versão do portfólio
+- [ ] 3 chamados restantes para o certificado First Line Support (17/20)
+- [ ] Meta de 436 pontos para o nível Ouro (atual: 314 pontos, nível Prata)
+- [ ] Publicar os prints da Sessão 3 após borrar nome, e-mail e ramal do solicitante fictício
