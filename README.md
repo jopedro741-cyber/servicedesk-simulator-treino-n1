@@ -4,7 +4,9 @@ Registro prático de treino em atendimento de suporte N1 na plataforma [ServiceD
 
 Este projeto complementa meu [laboratório de GLPI](https://github.com/jopedro741-cyber/glpi-service-desk-lab): lá eu montei o ambiente (departamentos, grupos N1/N2, categorias, SLA e base de conhecimento); aqui eu mostro o atendimento em si — triagem, comunicação com o usuário, troubleshooting e fechamento documentado.
 
-**Status:** em andamento · **Início:** 20/12/2026 · **Total:** 18 chamados na lista · 314 pontos · nível Prata (436 para Ouro) · ranking global #13.671 · 17/20 para o certificado First Line Support (faltam 3) · precisão 92% · tempo médio 12 min · **Autor:** João Pedro Ferreira da Silva — estudante de Análise e Desenvolvimento de Sistemas (UniUnica), buscando vaga de suporte N1 / service desk.
+**Status:** em andamento · **Início:** 20/12/2026 · **Total:** 21 chamados resolvidos · 378 pontos · nível Prata (372 para Ouro) · ranking global #11.605 · certificado First Line Support concluído · próximo certificado Fundações de Suporte de TI em 21/50 · precisão 95% · 4h38m registradas · **Autor:** João Pedro Ferreira da Silva — estudante de Análise e Desenvolvimento de Sistemas (UniUnica), buscando vaga de suporte N1 / service desk.
+
+> **Certificado First Line Support concluído** — 21 chamados resolvidos no ServiceDesk Simulator, com 95% de precisão e 378 pontos (nível Prata). Os chamados cobrem rede, hardware, acesso e software, incluindo um caso de pedido de acesso elevado sem confirmação do RH, escalado para a equipe de segurança em vez de concedido.
 
 ## Sessão 1 — 20/12/2026
 
@@ -87,6 +89,17 @@ Os prints desta sessão ainda não foram publicados: os capturados trazem nome, 
 - Acesso elevado exige confirmação por canal autorizado — nunca só pela palavra de quem pede.
 - A repetição do roteiro de VPN (limpeza de cache, reinício e confirmação) virou procedimento dominado.
 
+## Sessão 4 — 26 e 27/12/2026
+
+**Resultado:** 4 chamados novos · total 21 chamados resolvidos · 378 pontos, nível Prata (372 para Ouro) · ranking global #11.605 · certificado First Line Support concluído · próximo certificado Fundações de Suporte de TI em 21/50 · precisão 95% · 4h38m registradas
+
+| Chamado | Tipo |
+|---|---|
+| Segundo monitor com tela preta | Hardware |
+| Botões do mouse | Hardware |
+| Calendário sem sincronizar | Software |
+| Impressora com luz de papel emperrado | Hardware |
+
 ## O que pratico aqui
 
 - Triagem e classificação: incidente x requisição x problema
@@ -98,6 +111,7 @@ Os prints desta sessão ainda não foram publicados: os capturados trazem nome, 
 ## Próximos passos
 
 - [x] Sessão 2: print do ticket + print do chat em cada chamado, antes de fechar
-- [ ] 3 chamados restantes para o certificado First Line Support (17/20)
-- [ ] Meta de 436 pontos para o nível Ouro (atual: 314 pontos, nível Prata)
+- [x] Certificado First Line Support concluído (21 chamados resolvidos)
+- [ ] Próximo certificado: Fundações de Suporte de TI (21/50)
+- [ ] Meta de 372 pontos para o nível Ouro (atual: 378 pontos, nível Prata)
 - [ ] Publicar os prints da Sessão 3 após borrar nome, e-mail e ramal do solicitante fictício
